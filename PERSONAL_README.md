@@ -218,14 +218,26 @@ python code/b4_local_agent_llm.py --model_config configs/model.yaml --messages d
 
 基础功能独立运行截图与关键输出文件截图。
 
+生成文件目录截图：
 ![生成文件目录截图](docs/images/screenshot_20260714_133417.png)
+error_tool_real截图：
 ![error_tool_real截图](docs/images/screenshot_20260714_134537.png)
+with_tool_real截图：
 ![with_tool_real截图](docs/images/screenshot_20260714_135138.png)
+no_tool_real截图：
 ![no_tool_real截图](docs/images/screenshot_20260714_135427.png)
+with_tool_plan截图：
 ![with_tool_plan截图](docs/images/screenshot_20260714_135139.png)
+no_tool_plan截图：
 ![no_tool_plan截图](docs/images/screenshot_20260714_135647.png)
-
-
+error_tool_native截图：
+![error_tool_native截图](docs/images/screenshot_20260714_135793.png)
+with_tool_native截图：
+![with_tool_native截图](docs/images/screenshot_20260714_136024.png)
+no_tool_native截图：
+![no_tool_native截图](docs/images/screenshot_20260714_136351.png)
+model_qwen3.5_4b截图：
+![model_qwen3.5_4b截图](docs/images/screenshot_20260714_136357.png)
 
 ---
 
