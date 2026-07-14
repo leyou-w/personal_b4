@@ -1,0 +1,4 @@
+transformers>=4.57.3
+torch>=2.3.0
+pyyaml>=6.0.1
+openai>=1.0.0

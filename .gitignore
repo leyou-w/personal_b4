@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+outputs/
+*.pt
+*.bin
+*.safetensors
+.DS_Store
